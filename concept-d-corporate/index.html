@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TScan Therapeutics, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  TScan Therapeutics, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/tscantherapeutics-ir-concept/
+  Styled from the company's own CORPORATE website (https://www.tscan.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. This build (tscan.com) uses:
+    1 typographic hero -> 2-4 image + text modules in the site's hexagon frames.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="TScan Therapeutics, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-type" data-index="0">
+      <!-- Module: tscan.com homepage hero: "Engineering" set as an outline over "Immunity" in solid indigo Figtree 700,
+           bold-lead description, pink .elementor-button; the site's hexagon cell image. Facts: [Nov 30 release] About. -->
+      <img class="hero-cell" src="assets/slide-1.png" alt="Hexagon-framed micrograph of cells in TScan pink and indigo, from tscan.com">
+      <div class="type-copy">
+        <h2><span class="outline">Engineering</span><br>Immunity</h2>
+        <p class="hero-desc"><strong>TScan is a clinical-stage biotechnology company</strong> developing investigational TCR-T therapies engineered inside the patient, for solid tumors.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">11</p>
+            <p class="d-label">TCR-Ts cleared through INDs in 5&nbsp;years</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">72</p>
+            <p class="d-label">Patients treated in TScan trials</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 — FDA feedback -->
+    <section class="slide m-split" data-index="1">
+      <!-- Module: tscan.com "Building toward patient impact" module (its family photo, hexagon frame). Facts: [Nov 30 release] regulatory update; [deck s21] milestones. -->
+      <figure class="split-fig">
+        <span class="hex-ghost g1"></span><span class="hex-ghost g2"></span>
+        <img class="split-photo" src="assets/slide-2.jpg" alt="Illustrative image: a grandfather and granddaughter touching foreheads, from tscan.com">
+        <figcaption>Illustrative image</figcaption>
+      </figure>
+      <div class="split-card">
+        <p class="d-eyebrow">Regulatory update &middot; Nov 30, 2026</p>
+        <h2>Positive Pre-IND Meeting with the FDA</h2>
+        <p class="split-body">TScan reports FDA alignment on its non-clinical studies, manufacturing criteria and Phase 1 design.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">Q3 2027</p>
+            <p class="d-label">Two IND filings planned</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">Q4 2027</p>
+            <p class="d-label">First patient dosing planned</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Platform -->
+    <section class="slide m-split" data-index="2">
+      <!-- Module: tscan.com science module (its pink-toned lab photo, hexagon frame). Facts: [Nov 30 release] preclinical data update. -->
+      <figure class="split-fig">
+        <span class="hex-ghost g1"></span><span class="hex-ghost g2"></span>
+        <img class="split-photo" src="assets/slide-3.jpg" alt="Pink-toned photo of a scientist at a microscope, from tscan.com">
+      </figure>
+      <div class="split-card">
+        <p class="d-eyebrow">In vivo platform &middot; Preclinical</p>
+        <h2>In Mouse Models, In Vivo Beat Ex Vivo</h2>
+        <ul class="d-list">
+          <li>Better anti-tumor activity than ex vivo-made cells in a lung cancer model</li>
+          <li>In vivo-made TCR-T cells expanded substantially</li>
+          <li>No sign of weight loss or excessive cytokine release</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Off the shelf -->
+    <section class="slide m-split" data-index="3">
+      <!-- Module: tscan.com patient module (its smiling-woman photo, hexagon frame). Facts: [deck s4] cost of goods, patient journey (company estimates). -->
+      <figure class="split-fig">
+        <span class="hex-ghost g1"></span><span class="hex-ghost g2"></span>
+        <img class="split-photo" src="assets/slide-4.jpg" alt="Illustrative image: a smiling woman outdoors, from tscan.com">
+        <figcaption>Illustrative image</figcaption>
+      </figure>
+      <div class="split-card">
+        <p class="d-eyebrow">Off the shelf &middot; Company estimates</p>
+        <h2>One Infusion, Made in Batches, Dosed on Demand</h2>
+        <p class="split-body">Designed to skip apheresis, patient-specific manufacturing and lymphodepletion.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">&lt;$40K</p>
+            <p class="d-label">Est. cost of goods per patient, in vivo</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">~$270K</p>
+            <p class="d-label">Est. cost per patient, ex vivo TCR-T</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.svg" alt="TScan Therapeutics, Inc." width="96" height="28">
+    <span id="ticker">NASDAQ:&nbsp;TCRX</span>
+  </header>
+
+  <!-- Slider controls: round indigo buttons, like the site's circle-arrow timeline controls -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: FDA feedback"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Platform"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Off the shelf"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors &amp; Media</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>TScan's candidates are investigational and not FDA-approved. Mouse data may not predict results in people. Forward-looking statements, incl. IND, dosing and data timing and cost estimates. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
